@@ -1,8 +1,26 @@
 from player import Player
 from dealer import Dealer
 
+def displayRules():
+#Prints a clear summary of Texas Hold'em rules using a single multi-line string.
+    rules = """=======================================================
+         WELCOME TO 1v1 TEXAS HOLD'EM POKER!
+=======================================================
+HOW TO PLAY:
+1. Goal: Win all of the Dealer's chips.
+2. Cards: You and the Dealer each get 2 private cards.
+3. Board: 5 community cards are dealt in 3 stages:
+   - Flop (3 cards) -> Turn (1 card) -> River (1 card)
+4. Actions: On your turn, type 'fold', 'call', or 'raise' 
+(regardless of capitalization or whitespace!)
+5. Showdown: Best 5-card poker hand (using any mix of 
+your 2 cards + the 5 board cards) wins the pot!
+======================================================="""
+    print(rules)
+
 def runGameLoop():
 # Runs the main game loop for the THP (Texas Hold'em Poker) game. It initializes the player and dealer, and manages the flow of the game.
+    displayRules()
     # ---------------------------------------------------------
     # STEP 1: Initialize Player & Dealer Opponent
     # ---------------------------------------------------------
@@ -11,8 +29,6 @@ def runGameLoop():
     # Create the human player and the AI dealer with equal starting stacks
     humanPlayer = Player("You", startingChips)
     dealerOpponent = Dealer("Dealer", startingChips)
-
-    print("--- Welcome to 1v1 Texas Hold'em Poker! ---")
 
     # ---------------------------------------------------------
     # STEP 2: Main Game Loop

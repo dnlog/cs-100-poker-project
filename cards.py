@@ -8,10 +8,10 @@ def createDeck():
     # STEP 1: Initialize empty list
     deck = []
 
-    # STEP 2: Outer Loop for 4 Suits (Diamond: suit < 4)
+    # STEP 2: Outer loop for 4 suits (suit < 4)
     for suit in range(4):
         
-        # STEP 3: Inner Loop for 13 Ranks (Diamond: rank < 13)
+        # STEP 3: Inner loop for 13 ranks (rank < 13)
         for rank in range(13):
             
             # STEP 4: Calculate unique card ID (0 to 51) using math

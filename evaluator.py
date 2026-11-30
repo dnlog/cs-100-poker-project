@@ -1,5 +1,5 @@
 from itertools import combinations
-# Takes the combinations library from itertools to generate all possible 5-card combinations from the player's 7 available cards.
+# Takes the combinations function from itertools library to generate all possible 5-card combinations from the player's 7 available cards.
 
 def score5Cards(fiveCards):
     # Evaluates a specific 5-card hand and returns a tuple score: (handRankCategory, tieBreakerRanks)

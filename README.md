@@ -8,12 +8,12 @@ Students, especially those in college, can become bored pretty quickly and need 
 To cure student boredom, we decided to create our own version of Texas Hold’em Poker using Python. With our application, students can easily play a round of poker with an automated dealer and follow the basics of the game. Not only does it keep them away from the screens for a while, it also gives them something fun to learn at their own pace.
 
 **Core Features:**
-- The 'dealer', which automatically deals cards in every round to the player
-- Ability to shuffle the deck
-- Ability to to fold, call, raise, etc.
-- Ability to adjust the difficulty of the opponent
+- The *Dealer*, which automatically deals cards in every round to the player
+- Shuffle the deck for every round
+- Ability to fold, call, raise, etc.
+- Ability to adjust the difficulty (easy/medium/hard) of the dealer/opponent
 
-**Core CS-100 Concepts:**
+**CS-100 Concepts:**
 - Conditionals (if/else/elif)
 - Loops (for/while) 
 - Functions

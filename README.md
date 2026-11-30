@@ -11,7 +11,7 @@ To cure student boredom, we decided to create our own version of Texas Hold’em
 - The *Dealer*, which automatically deals cards in each round to the player
 - Shuffle the deck for every round
 - Ability to fold, call, raise, etc.
-- Ability to adjust the difficulty (easy/medium/hard) of the dealer/opponent
+- Ability to adjust the difficulty (easy/medium/hard) of the dealer (opponent)
 
 **CS-100 Concepts:**
 - Conditionals (if/else/elif)

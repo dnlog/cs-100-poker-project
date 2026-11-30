@@ -2,7 +2,7 @@ from player import Player
 from dealer import Dealer
 
 def displayRules():
-#Prints a clear summary of Texas Hold'em rules using a single multi-line string.
+# Prints a clear summary of Texas Hold'em Poker rules using a single multi-line string.
     rules = """=======================================================
          WELCOME TO 1v1 TEXAS HOLD'EM POKER!
 =======================================================
@@ -19,34 +19,27 @@ your 2 cards + the 5 board cards) wins the pot!
     print(rules)
 
 def runGameLoop():
-# Runs the main game loop for the THP (Texas Hold'em Poker) game. It initializes the player and dealer, and manages the flow of the game.
+# Runs the main game loop for the Texas Hold'em Poker game. It initializes the player and dealer, and manages the flow of the game.
     displayRules()
-    # ---------------------------------------------------------
-    # STEP 1: Initialize Player & Dealer Opponent
-    # ---------------------------------------------------------
+
+    # STEP 1: Initialize Player (human) and Dealer (opponent)
     startingChips = 1000
-    
     # Create the human player and the AI dealer with equal starting stacks
     humanPlayer = Player("You", startingChips)
     dealerOpponent = Dealer("Dealer", startingChips)
 
-    # ---------------------------------------------------------
     # STEP 2: Main Game Loop
-    # ---------------------------------------------------------
     # Keep playing hands as long as BOTH participants still have chips > 0
+
     while humanPlayer.chips > 0 and dealerOpponent.chips > 0:
         
         print(f"\nCurrent Stacks -> You: {humanPlayer.chips} | Dealer: {dealerOpponent.chips}")
         
-        # -----------------------------------------------------
-        # STEP 3: Play One Hand Cycle
-        # -----------------------------------------------------
+        # STEP 3: Play one hand cycle
         # The dealer runs the round between itself and the human player
         dealerOpponent.startHandCycle(humanPlayer)
 
-    # ---------------------------------------------------------
     # STEP 4: Announce the Winner
-    # ---------------------------------------------------------
     # Once the while loop breaks, check who still has chips left
     if humanPlayer.chips > 0:
         print(f"\nGAME OVER! You beat the Dealer and won all {humanPlayer.chips} chips!")

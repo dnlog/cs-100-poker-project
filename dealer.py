@@ -93,7 +93,7 @@ class Dealer:
                 print("Board:", [formatCard(c) for c in communityCards])
 
             # Human acts first, then Dealer responds
-            playerBet = humanPlayer.get_action(current_bet=0)
+            playerBet = humanPlayer.getAction(current_bet=0)
             self.pot += playerBet
 
             # Short-circuit check; if human folds, Dealer wins immediately

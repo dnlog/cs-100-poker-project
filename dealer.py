@@ -18,7 +18,7 @@ class Dealer:
         # Evaluate current hand strength (0 = High Card, 1 = Pair, 2+ = Two Pair or better)
         availableCards = self.hand + communityCards
         if len(availableCards) >= 5:
-            handRank = evaluate7Cards(availableCards)
+            handRank = evaluate7Cards(availableCards)[0]
         else:
             # Pre-flop check: see if hole cards are a pair or contain a Face Card/Ace (rank >= 9)
             r1 = self.hand[0] % 13

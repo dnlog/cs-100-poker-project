@@ -14,7 +14,7 @@ def score5Cards(fiveCards):
 
     # Check Straight: 5 unique ranks where highest minus lowest equals 4
     uniqueRanks = sorted(set(ranks), reverse=True)
-    isStraight = (len(uniqueRanks) == 5) and (uniqueRanks[0] - uniqueRanks[4] == 4)
+    isStraight = (len(uniqueRanks) == 5) and (uniqueRanks[0] - uniqueRanks[-1] == 4)
 
     # Edge case: Ace-low straight (A-2-3-4-5 -> ranks)
     if uniqueRanks == [12, 3, 2, 1, 0]:  # Ace counts as high (12) for tie-breaking

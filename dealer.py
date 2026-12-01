@@ -21,8 +21,8 @@ class Dealer:
             handRank = evaluate7Cards(availableCards)
         else:
             # Pre-flop check: see if hole cards are a pair or contain a Face Card/Ace (rank >= 9)
-            r1 = self.hand % 13
-            r2 = self.hand % 13
+            r1 = self.hand[0] % 13
+            r2 = self.hand[1] % 13
             handRank = 1 if (r1 == r2 or r1 >= 9 or r2 >= 9) else 0
 
         # EASY DIFFICULTY (purely random decisions)

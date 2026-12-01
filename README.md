@@ -27,7 +27,7 @@ The following terms are used in the game, and will be useful to know as you are 
 3. **Call (action):** Matches the current highest bet so you can stay in the hand without increasing the stakes.
 4. **Raise (action):** Matches the current bet and put in extra chips on top, forcing other players to pay the new, higher amount.
 5. **Fold (action):** Gives up on your current hand, forfeiting whatever chips you already have in the pot.
-6. **Preflop:** The first round of betting before any community cards appear, where you decide whether your starting two cards are worth playing.
-7. **Postflop:** Every round of betting after the first three shared cards hit the table (covering the flop, turn, and river), where you see how your cards combine with the board.
+6. **Pre-Flop:** The first round of betting before any community cards appear, where you decide whether your starting two cards are worth playing.
+7. **Post-Flop:** Every round of betting after the first three shared cards hit the table (covering the flop, turn, and river), where you see how your cards combine with the board.
 8. **Turn:** The fourth shared community card dealt face-up in the middle of the table, followed by another round of betting.
 9. **River:** The fifth and final shared community card dealt face-up on the table, triggering the last round of betting before remaining players reveal their hands.

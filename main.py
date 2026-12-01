@@ -22,6 +22,11 @@ def runGameLoop():
 # Runs the main game loop for the Texas Hold'em Poker game. It initializes the player and dealer, and manages the flow of the game.
     displayRules()
 
+     # Let user choose a difficulty level using a validation loop
+    difficulty = ""
+    while difficulty not in ["easy", "medium", "hard"]:
+        difficulty = input("\nSelect Dealer Difficulty (easy/medium/hard): ").strip().lower()
+
     # STEP 1: Initialize Player (human) and Dealer (opponent)
     startingChips = 1000
     # Create the human player and the AI dealer with equal starting stacks

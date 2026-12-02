@@ -31,3 +31,4 @@ The following terms are used in the game, and will be useful to know as you are 
 7. **Post-Flop:** Every round of betting after the first three shared cards hit the table (covering the flop, turn, and river), where you see how your cards combine with the board.
 8. **Turn:** The fourth shared community card dealt face-up in the middle of the table, followed by another round of betting.
 9. **River:** The fifth and final shared community card dealt face-up on the table, triggering the last round of betting before remaining players reveal their hands.
+10. **Showdown:** A mode in which players reveal their hole cards during the River (final) round, and the player with the highest five-card hand wins the pot.
